@@ -1,0 +1,19 @@
+{
+  "name": "saihm-clean-commits",
+  "version": "1.0.4",
+  "description": "Finds keys and private data before a push, also in older commits, writes commit messages and pull requests with the real reasons, and checks a package before it goes in.",
+  "author": {
+    "name": "SAIHM, Inc.",
+    "url": "https://saihm.net"
+  },
+  "homepage": "https://workforce.saihm.net",
+  "license": "Apache-2.0",
+  "keywords": [
+    "git",
+    "secrets",
+    "commit-messages",
+    "pull-requests",
+    "dependencies"
+  ],
+  "displayName": "SAIHM Clean Commits"
+}

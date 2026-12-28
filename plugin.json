@@ -1,0 +1,47 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "saihm-clean-commits",
+  "version": "1.0.4",
+  "description": "Finds keys and private data before a push, also in older commits, writes commit messages and pull requests with the real reasons, and checks a package before it goes in.",
+  "author": {
+    "name": "SAIHM, Inc.",
+    "url": "https://saihm.net"
+  },
+  "homepage": "https://workforce.saihm.net",
+  "license": "Apache-2.0",
+  "keywords": [
+    "git",
+    "secrets",
+    "commit-messages",
+    "pull-requests",
+    "dependencies"
+  ],
+  "extensions": {
+    "com.openai": {
+      "requires_local_executor": true,
+      "interface": {
+        "displayName": "SAIHM Clean Commits",
+        "shortDescription": "Checks what leaves your repo",
+        "longDescription": "Three skills that look at what leaves your project and at what comes in, before it happens. Before a push, a commit or a pull request, one looks for keys, passwords and private data, also in older commits, and stops when it finds something. One writes commit messages, pull request texts and release notes with the real reasons and only the checks that ran. One checks a package or a copied script: exact name, upkeep, license, known security problems, and what a script would do. For everybody who has an AI agent work in a git repository. The programs run on your computer, in Node.js 24 or later, and send nothing to us. They know common kinds of keys, tokens and passwords; a check is a help, not a guarantee.",
+        "developerName": "SAIHM, Inc.",
+        "category": "Developer Tools",
+        "capabilities": [
+          "Read the project's files and commits",
+          "Ask the git server what is new",
+          "Look up a public package"
+        ],
+        "websiteURL": "https://workforce.saihm.net",
+        "supportURL": "https://saihm.net/contact",
+        "privacyPolicyURL": "https://saihm.net/terms#privacy",
+        "termsOfServiceURL": "https://saihm.net/terms",
+        "defaultPrompt": [
+          "Push my branch.",
+          "Write the pull request for this.",
+          "Add fast-csv to the project, I need it for the export."
+        ],
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}
